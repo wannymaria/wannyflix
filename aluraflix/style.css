@@ -1,0 +1,19 @@
+body {
+    color: white;
+    background: greenyellow;
+    margin: 0px;
+}
+
+header{
+    border-bottom: solid 2px rgb(22,53,198);
+    padding: 20px;
+    font-size: 32px;
+    color:rgb(22,53,198);
+
+}
+section{
+    backgorund: rgb(28,182,60);
+    padding-bottom: 80px;
+    padding-top:8opx;
+}
+
